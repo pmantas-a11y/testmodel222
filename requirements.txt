@@ -1,0 +1,8 @@
+streamlit==1.36.0
+yfinance==0.2.52
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.4.2
+pandas-datareader==0.10.0
+fastapi==0.111.0
+uvicorn==0.30.1
